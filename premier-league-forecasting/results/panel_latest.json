@@ -1,0 +1,254 @@
+{
+  "asked_at": "2026-12-02T00:53:02.425909",
+  "models": [
+    "baidu/ernie-5.5-flash-preview:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-super-vl:free"
+  ],
+  "fixtures": [
+    {
+      "kickoff": "2026-12-02T19:30:00",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.55,
+          0.24,
+          0.21
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.48,
+          0.27,
+          0.25
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.52,
+          0.26,
+          0.22
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.48,
+          0.26,
+          0.26
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-02T19:30:00",
+      "home": "Hull",
+      "away": "Nott'm Forest",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.32,
+          0.28,
+          0.4
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.38,
+          0.29,
+          0.33
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.35000000000000003,
+          0.30000000000000004,
+          0.35000000000000003
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.35,
+          0.28,
+          0.37
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-02T19:30:00",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.68,
+          0.2,
+          0.12
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.62,
+          0.23,
+          0.15
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.68,
+          0.2,
+          0.12
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.68,
+          0.2,
+          0.12
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-02T19:30:00",
+      "home": "Man City",
+      "away": "Leeds",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.66,
+          0.21,
+          0.13
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.65,
+          0.22,
+          0.13
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.66,
+          0.22,
+          0.12
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.7000000000000001,
+          0.20000000000000004,
+          0.10000000000000002
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-02T20:15:00",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.46,
+          0.26,
+          0.28
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.52,
+          0.26,
+          0.22
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.42,
+          0.28,
+          0.3
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.52,
+          0.25,
+          0.23
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-02T20:15:00",
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.36,
+          0.27,
+          0.37
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.34,
+          0.3,
+          0.36
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.4,
+          0.3,
+          0.3
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.36,
+          0.28,
+          0.36
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-02T20:15:00",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.28,
+          0.25,
+          0.47
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.22,
+          0.25,
+          0.53
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.56,
+          0.24,
+          0.2
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.3,
+          0.25,
+          0.45
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-02T20:15:00",
+      "home": "Newcastle",
+      "away": "Man United",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.48,
+          0.26,
+          0.26
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.46,
+          0.28,
+          0.26
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.45,
+          0.26,
+          0.29
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.45,
+          0.27,
+          0.28
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-03T20:00:00",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "forecasts": {
+        "baidu/ernie-5.5-flash-preview:free": [
+          0.52,
+          0.25,
+          0.23
+        ],
+        "nvidia/nemotron-3-ultra-550b-a55b:free": [
+          0.47,
+          0.27,
+          0.26
+        ],
+        "nvidia/nemotron-3.5-lightning:free": [
+          0.48,
+          0.28,
+          0.24
+        ],
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.55,
+          0.24,
+          0.21
+        ]
+      }
+    }
+  ]
+}
