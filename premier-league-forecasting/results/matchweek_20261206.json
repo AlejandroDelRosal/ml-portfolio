@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-06T15:00:34.183575",
+  "settings": {
+    "xi": 0.003,
+    "weight": 0.0,
+    "min_edge": 0.0,
+    "demonstrable_edge": false
+  },
+  "fixtures": [
+    {
+      "Datetime": "2026-12-06T16:30:00.000",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Arsenal",
+      "AvgH": 3.83,
+      "AvgD": 3.46,
+      "AvgA": 1.94,
+      "p_home": 0.2407513558,
+      "p_draw": 0.2682014123,
+      "p_away": 0.491047232,
+      "p_home_model": 0.1776081329,
+      "p_draw_model": 0.274934305,
+      "p_away_model": 0.547457562,
+      "p_home_market": 0.2407513558,
+      "p_draw_market": 0.2682014123,
+      "p_away_market": 0.491047232,
+      "Season": "2026-27"
+    }
+  ],
+  "picks": []
+}
