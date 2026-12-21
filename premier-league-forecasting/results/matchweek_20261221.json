@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-21T13:58:04.655336",
+  "settings": {
+    "xi": 0.003,
+    "weight": 0.0,
+    "min_edge": 0.0,
+    "demonstrable_edge": false
+  },
+  "fixtures": [
+    {
+      "Datetime": "2026-12-21T20:00:00.000",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Aston Villa",
+      "AvgH": 1.97,
+      "AvgD": 3.78,
+      "AvgA": 3.4,
+      "p_home": 0.4830653145,
+      "p_draw": 0.2439348385,
+      "p_away": 0.272999847,
+      "p_home_model": 0.4559349944,
+      "p_draw_model": 0.2344725292,
+      "p_away_model": 0.3095924763,
+      "p_home_market": 0.4830653145,
+      "p_draw_market": 0.2439348385,
+      "p_away_market": 0.272999847,
+      "Season": "2026-27"
+    }
+  ],
+  "picks": []
+}
