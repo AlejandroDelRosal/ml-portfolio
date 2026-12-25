@@ -1,0 +1,128 @@
+{
+  "asked_at": "2026-12-25T12:55:39.218543",
+  "models": [
+    "nvidia/nemotron-3.5-super-vl:free"
+  ],
+  "fixtures": [
+    {
+      "kickoff": "2026-12-26T12:30:00",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.45,
+          0.27,
+          0.28
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-26T15:00:00",
+      "home": "Everton",
+      "away": "Sunderland",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.42,
+          0.28,
+          0.3
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-26T15:00:00",
+      "home": "Fulham",
+      "away": "Brighton",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.32,
+          0.27,
+          0.41
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-26T15:00:00",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.33,
+          0.26,
+          0.41
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-26T15:00:00",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.52,
+          0.24,
+          0.24
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-26T17:30:00",
+      "home": "Hull",
+      "away": "Liverpool",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.12,
+          0.18,
+          0.7
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-26T20:00:00",
+      "home": "Newcastle",
+      "away": "Man City",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.28,
+          0.24,
+          0.48
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-27T14:00:00",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.15,
+          0.2,
+          0.65
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-27T16:30:00",
+      "home": "Man United",
+      "away": "Nott'm Forest",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.4,
+          0.28,
+          0.32
+        ]
+      }
+    },
+    {
+      "kickoff": "2026-12-27T19:00:00",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "forecasts": {
+        "nvidia/nemotron-3.5-super-vl:free": [
+          0.25,
+          0.26,
+          0.49
+        ]
+      }
+    }
+  ]
+}

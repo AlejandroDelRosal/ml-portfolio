@@ -1,0 +1,11 @@
+model,asked_at,Datetime,HomeTeam,AwayTeam,p_home,p_draw,p_away,p_over25
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-26 12:30:00,Aston Villa,Leeds,0.45,0.27,0.28,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-26 15:00:00,Everton,Sunderland,0.42,0.28,0.3,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-26 15:00:00,Fulham,Brighton,0.32,0.27,0.41,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-26 15:00:00,Ipswich,Brentford,0.33,0.26,0.41,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-26 15:00:00,Tottenham,Bournemouth,0.52,0.24,0.24,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-26 17:30:00,Hull,Liverpool,0.12,0.18,0.7,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-26 20:00:00,Newcastle,Man City,0.28,0.24,0.48,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-27 14:00:00,Coventry,Chelsea,0.15,0.2,0.65,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-27 16:30:00,Man United,Nott'm Forest,0.4,0.28,0.32,
+nvidia/nemotron-3.5-super-vl:free,2026-12-25 12:55:39.218543,2026-12-27 19:00:00,Crystal Palace,Arsenal,0.25,0.26,0.49,
