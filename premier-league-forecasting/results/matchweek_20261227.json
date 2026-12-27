@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-27T12:29:22.646433",
+  "settings": {
+    "xi": 0.003,
+    "weight": 0.0,
+    "min_edge": 0.0,
+    "demonstrable_edge": false
+  },
+  "fixtures": [
+    {
+      "Datetime": "2026-12-27T14:00:00.000",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Chelsea",
+      "AvgH": 4.62,
+      "AvgD": 4.27,
+      "AvgA": 1.63,
+      "p_home": 0.1972364952,
+      "p_draw": 0.2146711412,
+      "p_away": 0.5880923636,
+      "p_home_model": 0.1363897634,
+      "p_draw_model": 0.1717009771,
+      "p_away_model": 0.6919092595,
+      "p_home_market": 0.1972364952,
+      "p_draw_market": 0.2146711412,
+      "p_away_market": 0.5880923636,
+      "Season": "2026-27"
+    },
+    {
+      "Datetime": "2026-12-27T16:30:00.000",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Nott'm Forest",
+      "AvgH": 2.0,
+      "AvgD": 3.68,
+      "AvgA": 3.38,
+      "p_home": 0.4750970253,
+      "p_draw": 0.2506004632,
+      "p_away": 0.2743025115,
+      "p_home_model": 0.3889249851,
+      "p_draw_model": 0.2718655787,
+      "p_away_model": 0.3392094362,
+      "p_home_market": 0.4750970253,
+      "p_draw_market": 0.2506004632,
+      "p_away_market": 0.2743025115,
+      "Season": "2026-27"
+    },
+    {
+      "Datetime": "2026-12-27T19:00:00.000",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Arsenal",
+      "AvgH": 6.69,
+      "AvgD": 4.76,
+      "AvgA": 1.41,
+      "p_home": 0.1301063556,
+      "p_draw": 0.1894668136,
+      "p_away": 0.6804268308,
+      "p_home_model": 0.1288579941,
+      "p_draw_model": 0.2175640358,
+      "p_away_model": 0.6535779702,
+      "p_home_market": 0.1301063556,
+      "p_draw_market": 0.1894668136,
+      "p_away_market": 0.6804268308,
+      "Season": "2026-27"
+    }
+  ],
+  "picks": []
+}
