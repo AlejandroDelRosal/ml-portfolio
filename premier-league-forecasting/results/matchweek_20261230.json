@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:22:45.349686",
+  "generated_at": "2026-12-30T13:31:01.215672",
   "settings": {
     "xi": 0.003,
     "weight": 0.0,
@@ -7,60 +7,6 @@
     "demonstrable_edge": false
   },
   "fixtures": [
-    {
-      "Datetime": "2026-12-29T19:30:00.000",
-      "HomeTeam": "Hull",
-      "AwayTeam": "Leeds",
-      "AvgH": 4.56,
-      "AvgD": 3.54,
-      "AvgA": 1.79,
-      "p_home": 0.2011608552,
-      "p_draw": 0.2633490432,
-      "p_away": 0.5354901016,
-      "p_home_model": 0.5838081887,
-      "p_draw_model": 0.275821214,
-      "p_away_model": 0.1403705973,
-      "p_home_market": 0.2011608552,
-      "p_draw_market": 0.2633490432,
-      "p_away_market": 0.5354901016,
-      "Season": "2026-27"
-    },
-    {
-      "Datetime": "2026-12-29T19:30:00.000",
-      "HomeTeam": "Tottenham",
-      "AwayTeam": "Brighton",
-      "AvgH": 3.14,
-      "AvgD": 3.41,
-      "AvgA": 2.23,
-      "p_home": 0.298927694,
-      "p_draw": 0.2740929914,
-      "p_away": 0.4269793145,
-      "p_home_model": 0.2398408822,
-      "p_draw_model": 0.2905939793,
-      "p_away_model": 0.4695651385,
-      "p_home_market": 0.298927694,
-      "p_draw_market": 0.2740929914,
-      "p_away_market": 0.4269793145,
-      "Season": "2026-27"
-    },
-    {
-      "Datetime": "2026-12-29T20:15:00.000",
-      "HomeTeam": "Everton",
-      "AwayTeam": "Man City",
-      "AvgH": 5.04,
-      "AvgD": 4.24,
-      "AvgA": 1.59,
-      "p_home": 0.1797752911,
-      "p_draw": 0.2165661139,
-      "p_away": 0.603658595,
-      "p_home_model": 0.1893037044,
-      "p_draw_model": 0.2546772032,
-      "p_away_model": 0.5560190924,
-      "p_home_market": 0.1797752911,
-      "p_draw_market": 0.2165661139,
-      "p_away_market": 0.603658595,
-      "Season": "2026-27"
-    },
     {
       "Datetime": "2026-12-30T19:30:00.000",
       "HomeTeam": "Coventry",
