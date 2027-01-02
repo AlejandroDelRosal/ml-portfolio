@@ -7,50 +7,6 @@
   ],
   "fixtures": [
     {
-      "kickoff": "2027-01-01T20:00:00",
-      "home": "Leeds",
-      "away": "Everton",
-      "forecasts": {
-        "nvidia/nemotron-3.5-super-vl:free": [
-          0.42,
-          0.26,
-          0.32
-        ],
-        "particle-ai/particle-1:free": [
-          0.42,
-          0.28,
-          0.3
-        ],
-        "prime-intellect/intellect-4:free": [
-          0.43,
-          0.28,
-          0.29
-        ]
-      }
-    },
-    {
-      "kickoff": "2027-01-02T12:30:00",
-      "home": "Brighton",
-      "away": "Man United",
-      "forecasts": {
-        "nvidia/nemotron-3.5-super-vl:free": [
-          0.45,
-          0.25,
-          0.3
-        ],
-        "particle-ai/particle-1:free": [
-          0.43,
-          0.26,
-          0.31
-        ],
-        "prime-intellect/intellect-4:free": [
-          0.47,
-          0.27,
-          0.26
-        ]
-      }
-    },
-    {
       "kickoff": "2027-01-02T15:00:00",
       "home": "Arsenal",
       "away": "Ipswich",

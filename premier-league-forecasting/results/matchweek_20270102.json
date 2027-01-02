@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:20:05.411256",
+  "generated_at": "2027-01-02T12:53:25.477753",
   "settings": {
     "xi": 0.003,
     "weight": 0.0,
@@ -7,42 +7,6 @@
     "demonstrable_edge": false
   },
   "fixtures": [
-    {
-      "Datetime": "2027-01-01T20:00:00.000",
-      "HomeTeam": "Leeds",
-      "AwayTeam": "Everton",
-      "AvgH": 1.79,
-      "AvgD": 3.5,
-      "AvgA": 4.5,
-      "p_home": 0.533173083,
-      "p_draw": 0.2646047532,
-      "p_away": 0.2022221639,
-      "p_home_model": 0.515341625,
-      "p_draw_model": 0.3004791013,
-      "p_away_model": 0.1841792737,
-      "p_home_market": 0.533173083,
-      "p_draw_market": 0.2646047532,
-      "p_away_market": 0.2022221639,
-      "Season": "2026-27"
-    },
-    {
-      "Datetime": "2027-01-02T12:30:00.000",
-      "HomeTeam": "Brighton",
-      "AwayTeam": "Man United",
-      "AvgH": 1.8,
-      "AvgD": 3.97,
-      "AvgA": 3.87,
-      "p_home": 0.5304062523,
-      "p_draw": 0.2315985204,
-      "p_away": 0.2379952273,
-      "p_home_model": 0.603448142,
-      "p_draw_model": 0.2300079623,
-      "p_away_model": 0.1665438957,
-      "p_home_market": 0.5304062523,
-      "p_draw_market": 0.2315985204,
-      "p_away_market": 0.2379952273,
-      "Season": "2026-27"
-    },
     {
       "Datetime": "2027-01-02T15:00:00.000",
       "HomeTeam": "Arsenal",
